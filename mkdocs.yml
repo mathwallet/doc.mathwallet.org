@@ -31,6 +31,9 @@ nav:
         - Logos&Assets: 'https://blog.mathwallet.org/?p=396'
         - FAQ: en/more.md
 
+extra_javascript:
+    - javascripts/analytics.js
+
 plugins:
     - search
 
